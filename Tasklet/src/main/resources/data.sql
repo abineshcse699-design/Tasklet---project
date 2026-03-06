@@ -1,0 +1,5 @@
+INSERT INTO input_tasklet VALUES (1,'WITHDRAW','NEW',0);
+INSERT INTO input_tasklet VALUES (2,'TRANSFER','NEW',0);
+INSERT INTO input_tasklet VALUES (3,'DEPOSIT','NEW',0);
+
+COMMIT;
